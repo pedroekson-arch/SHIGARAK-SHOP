@@ -1,0 +1,15 @@
+{
+  "reviews": [
+    {
+      "id": "rev_85757327-5",
+      "userId": "usr_39337a40-1",
+      "userName": "Ekson P.",
+      "rating": 5,
+      "comment": "O site é top merece a exploração",
+      "verifiedBuyer": false,
+      "createdAt": "2026-12-10T12:30:50.101Z"
+    }
+  ],
+  "deletedIds": [],
+  "updatedAt": "2026-12-13T08:27:20.024Z"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SHIGARAK SHOP",
+  "description": "A Loja Mais Barato De Angola — Recargas Free Fire com SHIGA BOT inteligente e atendimento direto no WhatsApp.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
